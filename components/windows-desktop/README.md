@@ -1,10 +1,10 @@
-# Riverz AI · Windows desktop
+# riverz AI · Windows desktop
 
 **Local video editing with independent project windows and optional synchronization.**
 
 [Product overview](https://github.com/excelenciaempire/riverz-showcase) · [Engineering](ENGINEERING.md) · [Contact](https://github.com/excelenciaempire/riverz-showcase/issues/new?title=Professional%20inquiry)
 
-This case describes one component of Riverz AI.
+This case describes one component of riverz AI.
 
 ## Inside the application
 

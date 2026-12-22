@@ -1,4 +1,4 @@
-# Riverz AI engineering
+# riverz AI engineering
 
 ## Shared editing rules
 

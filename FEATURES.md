@@ -1,6 +1,97 @@
-# Feature tour
+# riverz AI: feature tour
 
-Research, creative production, editing and commerce workspaces are parts of one Riverz AI product.
+**English** · [Español](FEATURES.es.md)
+
+[Overview](README.md) · [Engineering](ENGINEERING.md) · [Captures](SCREENSHOTS.md)
+
+Captured from the live application on December 21, 2026, in its English interface.
+
+### One chat for the marketing team
+
+Pick a product and ask for an outcome: ads, a UGC video, a product page or a diagnosis of the account.
+
+![One chat for the marketing team](assets/riverz-home-2026-12-21.png)
+
+*The wall on the right shows reference ads from the library; they belong to their brands.*
+
+### Director
+
+Start from a concept, copy an ad, or pick a format: storytelling, acted mini-drama, song, VSL and more.
+
+![Director](assets/riverz-director-2026-12-21.png)
+
+*Example covers have Spanish text because the ads target Latin America.*
+
+### Video editor
+
+Multi-track timeline with generated scenes, captions, B-roll and audio. The Director panel edits the same project.
+
+![Video editor](assets/riverz-editor-2026-12-21.png)
+
+*A real project for VITALU, my own store. The clips marked “AI” are generated; the person does not exist.*
+
+### 3D ads
+
+Every creative placed in the funnel by who it reaches: new, warm, saturated or existing customers.
+
+![3D ads](assets/riverz-3d-ads-2026-12-21.png)
+
+*The built-in demo account; the spend figures are invented.*
+
+### Landing Lab
+
+Full funnels to adapt to a product: home, listicle, advertorial and product page.
+
+![Landing Lab](assets/riverz-landing-templates-2026-12-21.png)
+
+*Reference pages belong to their brands.*
+
+### Product-page image carousels
+
+Pick a product-page image sequence and rebuild it for your own product.
+
+![Product-page image carousels](assets/riverz-product-images-2026-12-21.png)
+
+*Reference images belong to their brands.*
+
+### Static ads
+
+A template library for image ads.
+
+![Static ads](assets/riverz-static-ads-2026-12-21.png)
+
+*Reference ads belong to their brands.*
+
+### Canvas
+
+Connect a brief, a reference and video steps; the price of each step shows before running it.
+
+![Canvas](assets/riverz-canvas-2026-12-21.png)
+
+*A saved draft. Nothing was generated for the capture.*
+
+### Model pricing
+
+What each provider charges for the same model, by length and resolution.
+
+![Model pricing](assets/riverz-model-pricing-2026-12-21.png)
+
+*Prices as displayed on December 21, 2026; not a quote.*
+
+### Autoclipping
+
+Drop a long video and get the moments worth publishing as short clips.
+
+![Autoclipping](assets/riverz-autoclipping-2026-12-21.png)
+
+*The strip is the application’s own illustration.*
+
+## Earlier captures: October and November 2026
+
+<details>
+<summary>Previous interface</summary>
+
+Research, creative production, editing and commerce workspaces are parts of one riverz AI product.
 
 [Overview](README.md) · [Capabilities](CAPABILITIES.md) · [Capture provenance](SCREENSHOTS.md)
 
@@ -64,7 +155,7 @@ Inspect a saved script and the approval boundary before generating production bl
 
 ![VSL production approval](assets/vsl-production-review-live-2026-11-04.png)
 
-*English interface with my Spanish Riverz script. Production is awaiting approval; there are no sequences yet and no export was performed.*
+*English interface with my Spanish riverz script. Production is awaiting approval; there are no sequences yet and no export was performed.*
 
 ### Playground: model and provider comparison
 
@@ -114,12 +205,12 @@ Inspect the store setup steps and the navigation for diagnosis, page variants, A
 
 ![CRO demo store setup](assets/cro-demo-setup-live-2026-11-05.png)
 
-*Riverz Demo development store with tracking setup pending and no active experiment. This is the setup interface; no measured conversion result, installation change or test launch is claimed.*
+*riverz Demo development store with tracking setup pending and no active experiment. This is the setup interface; no measured conversion result, installation change or test launch is claimed.*
 
 ## More interface views
 
-<details>
-<summary>14 earlier web, desktop and component captures</summary>
+
+
 
 ## Research
 
@@ -243,7 +334,7 @@ Arrange creative assets and inspect the intended social feed before publishing.
 
 ![Feed Studio planning](assets/feed-studio-plan-2026-10-25.png)
 
-*October 25, 2026 local application capture; Spanish/dark with Riverz creative assets. This is a planning preview.*
+*October 25, 2026 local application capture; Spanish/dark with riverz creative assets. This is a planning preview.*
 
 
 ## Connections
@@ -258,7 +349,7 @@ Inspect the account-scoped assistant connection settings.
 
 
 
-</details>
+
 
 ## Coverage and implementation notes
 
@@ -272,3 +363,5 @@ Inspect the account-scoped assistant connection settings.
 Screenshots are interface evidence at their recorded state. They do not establish that every provider is connected or that an end-to-end production run succeeded.
 
 [Back to overview](README.md)
+
+</details>

@@ -1,6 +1,6 @@
-# Riverz AI: product and implementation map
+# riverz AI: product and implementation map
 
-Riverz AI includes more than the five focused engineering cases. These are areas represented in its reviewed implementation. They share product context, accounts, media and background workflows.
+riverz AI includes more than the five focused engineering cases. These are areas represented in its reviewed implementation. They share product context, accounts, media and background workflows.
 
 | Area | Work represented |
 | --- | --- |

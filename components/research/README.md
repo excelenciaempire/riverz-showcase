@@ -1,10 +1,10 @@
-# Riverz AI · Product and market research
+# riverz AI · Product and market research
 
 **Collecting sources and turning them into reviewable product hypotheses.**
 
 [Product overview](https://github.com/excelenciaempire/riverz-showcase) · [Engineering](ENGINEERING.md) · [Contact](https://github.com/excelenciaempire/riverz-showcase/issues/new?title=Professional%20inquiry)
 
-This case describes one component of Riverz AI.
+This case describes one component of riverz AI.
 
 ## Inside the application
 

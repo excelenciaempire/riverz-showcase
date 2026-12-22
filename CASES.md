@@ -1,4 +1,4 @@
-# Five parts of Riverz AI
+# Five parts of riverz AI
 
 These cases describe components of **one product**, each with a different technical problem. They contain implementation summaries and decisions; the application source remains private.
 

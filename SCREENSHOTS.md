@@ -1,10 +1,29 @@
 # Original interface captures
 
-The overview and feature tour present areas of one Riverz AI product. Each capture shows only its named workspace and recorded state; populated QA timelines are identified separately from the empty web editor.
+## Current interface: December 21, 2026
+
+Direct Chrome `Page.captureScreenshot` at 1440x900 (1.5x) from the live application. Original bytes, no retouching or compositing. The account’s email was kept out of view with the application’s own sidebar control. The English interface was selected in the browser. No generation, publication or campaign ran for these captures.
+
+| File | Screen | SHA-256 |
+| --- | --- | --- |
+| [riverz-home-2026-12-21.png](assets/riverz-home-2026-12-21.png) | One chat for the marketing team | `2e8bba36e8a2860d947e598e6b2810b6d650e61434600e140e76f775227e452a` |
+| [riverz-director-2026-12-21.png](assets/riverz-director-2026-12-21.png) | Director | `e925424351b0aa485996c6b27b1606594490fedc8ad765f98e6843a50e49bc93` |
+| [riverz-editor-2026-12-21.png](assets/riverz-editor-2026-12-21.png) | Video editor | `0d78c22f7dd9e15083e249a7ee5e3e9d9aa4082f7b4ea67fd662d97a1320c790` |
+| [riverz-3d-ads-2026-12-21.png](assets/riverz-3d-ads-2026-12-21.png) | 3D ads | `42680ec0bdb9f0eaac658a2f3bbfb0861595f47361588081f942cc1876e53dd6` |
+| [riverz-landing-templates-2026-12-21.png](assets/riverz-landing-templates-2026-12-21.png) | Landing Lab | `354c024a0c0766289a4c3fa79d08d5d89f785e97e72ebdfb87b7b719e8b1765d` |
+| [riverz-product-images-2026-12-21.png](assets/riverz-product-images-2026-12-21.png) | Product-page image carousels | `ab3f6b4f6a2c8ce8ebf1a144f703b76d6d6dfe8cc32956e08910358bceab63bc` |
+| [riverz-static-ads-2026-12-21.png](assets/riverz-static-ads-2026-12-21.png) | Static ads | `189c6025aa660034889f516e1bdda24abd27f814ca0145c5d237563cc2388bb1` |
+| [riverz-canvas-2026-12-21.png](assets/riverz-canvas-2026-12-21.png) | Canvas | `b815b997987aa4274c9dd862e1d0089ca2bd244ccf1cd827ef2f128559addfe8` |
+| [riverz-model-pricing-2026-12-21.png](assets/riverz-model-pricing-2026-12-21.png) | Model pricing | `eca7154abd0c7264b5da188314fb07caf20fe6573610e2216f7b7ca1c1946b26` |
+| [riverz-autoclipping-2026-12-21.png](assets/riverz-autoclipping-2026-12-21.png) | Autoclipping | `92498dcee2afd610c7015c31e6a56e53854683322f090d3bebc16721e34a5a22` |
+
+## Earlier captures
+
+The overview and feature tour present areas of one riverz AI product. Each capture shows only its named workspace and recorded state; populated QA timelines are identified separately from the empty web editor.
 
 ## Video editor
 
-This PNG was captured directly from the running, authenticated Riverz AI web editor on 2026-11-03 using Chrome Page.captureScreenshot. It shows the native dark interface, generation controls, timeline and an empty project. The visible controls do not establish that a generation or export was completed.
+This PNG was captured directly from the running, authenticated riverz AI web editor on 2026-11-03 using Chrome Page.captureScreenshot. It shows the native dark interface, generation controls, timeline and an empty project. The visible controls do not establish that a generation or export was completed.
 
 The screenshot retains the application’s actual colors and text, including the welcome message retained in the project. Its pixels were copied unchanged into this repository. Customer media, account identifiers and product research are outside this view.
 
@@ -174,7 +193,7 @@ SHA-256: `9d0965fbea90b63335f34733cfabec146070e496133687aed76dbed81c13a2b0`
 
 [feed-studio-plan-2026-10-25.png](assets/feed-studio-plan-2026-10-25.png)
 
-October 25, 2026 local application capture; Spanish/dark with Riverz creative assets. This is a planning preview.
+October 25, 2026 local application capture; Spanish/dark with riverz creative assets. This is a planning preview.
 
 Original after-plan-local.png from the Feed Studio implementation/verification archive. It shows the native feed-planning interface and does not establish a completed social post.
 
@@ -262,7 +281,7 @@ SHA-256: `a0cf1ec3701d435c0e7b9369c0b835cea9bb800ee8d7f33ef5b4fcf2c7bb4889`
 
 Route: `/vsl/[existing project]`. Captured: `2026-11-05T04:24:20Z`.
 
-English interface with my Spanish Riverz script. Production is awaiting approval; there are no sequences yet and no export was performed.
+English interface with my Spanish riverz script. Production is awaiting approval; there are no sequences yet and no export was performed.
 
 SHA-256: `3cbf73380511b496db5c02efeef59dc986203b1fb23ff7373646c9b13615f4e1`
 
@@ -328,6 +347,6 @@ SHA-256: `961b2c0225c7be43aa0bd241f828e2410fa027bcadf73c3e8459edf41e515129`
 
 Route: `/landing-lab/mapa`. Captured: `2026-11-05T04:59:31Z`.
 
-Riverz Demo development store with tracking setup pending and no active experiment. This is the setup interface; no measured conversion result, installation change or test launch is claimed.
+riverz Demo development store with tracking setup pending and no active experiment. This is the setup interface; no measured conversion result, installation change or test launch is claimed.
 
 SHA-256: `4272663cf356fce54b720d7adf52c5489fc86fa611068ebd457868473455651b`

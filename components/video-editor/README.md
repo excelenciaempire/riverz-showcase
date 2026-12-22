@@ -1,12 +1,12 @@
-# Riverz AI · Video editor
+# riverz AI · Video editor
 
 **Timeline editing with reversible media operations.**
 
 [Product overview](https://github.com/excelenciaempire/riverz-showcase) · [Engineering](ENGINEERING.md) · [Contact](https://github.com/excelenciaempire/riverz-showcase/issues/new?title=Professional%20inquiry)
 
-This case describes one component of Riverz AI.
+This case describes one component of riverz AI.
 
-![Riverz web editor](../../assets/editor-workspace.png)
+![riverz web editor](../../assets/editor-workspace.png)
 
 *Original web-editor capture, November 3, 2026; empty project. [Capture details](SCREENSHOTS.md).*
 

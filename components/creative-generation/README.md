@@ -1,10 +1,10 @@
-# Riverz AI · Creative generation
+# riverz AI · Creative generation
 
 **From product context and creative concepts to generated media and an editable plan.**
 
 [Product overview](https://github.com/excelenciaempire/riverz-showcase) · [Engineering](ENGINEERING.md) · [Contact](https://github.com/excelenciaempire/riverz-showcase/issues/new?title=Professional%20inquiry)
 
-This case describes one component of Riverz AI.
+This case describes one component of riverz AI.
 
 ## Inside the application
 

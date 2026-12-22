@@ -1,10 +1,10 @@
-# Riverz AI · Assistant integrations
+# riverz AI · Assistant integrations
 
-**Connecting external assistants to permitted Riverz operations.**
+**Connecting external assistants to permitted riverz operations.**
 
 [Product overview](https://github.com/excelenciaempire/riverz-showcase) · [Engineering](ENGINEERING.md) · [Contact](https://github.com/excelenciaempire/riverz-showcase/issues/new?title=Professional%20inquiry)
 
-This case describes one component of Riverz AI.
+This case describes one component of riverz AI.
 
 ## Inside the application
 

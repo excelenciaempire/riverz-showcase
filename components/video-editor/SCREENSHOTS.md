@@ -1,6 +1,6 @@
 # Original interface screenshot
 
-This is the same original PNG used by the main Riverz case study. It was captured directly from the authenticated web editor on 2026-11-03 using Chrome Page.captureScreenshot. The image shows native controls and an empty timeline, with the generation panel open. No generation or rendering was performed for this screenshot.
+This is the same original PNG used by the main riverz case study. It was captured directly from the authenticated web editor on 2026-11-03 using Chrome Page.captureScreenshot. The image shows native controls and an empty timeline, with the generation panel open. No generation or rendering was performed for this screenshot.
 
 The file is copied byte for byte from the browser capture. It is a web-editor screenshot; it does not establish desktop runtime behavior or a populated editing workflow.
 
